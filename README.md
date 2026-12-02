@@ -10,17 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://rainbryan.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-rainbryan.com-7aa2f7?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/547621198180384789" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-@RainBryan-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  <a href="https://steamcommunity.com/id/RainBryan" target="_blank">
-    <img src="https://img.shields.io/badge/Steam-RainBryan-000000?style=for-the-badge&logo=steam&logoColor=white" />
-  </a>
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=RainBryan&style=for-the-badge&color=3d59a1&label=PROFILE+VIEWS" />
+  <a href="https://rainbryan.com"><img src="https://img.shields.io/badge/rainbryan.com-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" /></a>&nbsp;
+  <a href="https://discord.com/users/547621198180384789"><img src="https://img.shields.io/badge/Discord-1a1b27?style=for-the-badge&logo=discord&logoColor=5865F2" /></a>&nbsp;
+  <a href="https://steamcommunity.com/id/RainBryan"><img src="https://img.shields.io/badge/Steam-1a1b27?style=for-the-badge&logo=steam&logoColor=c0caf5" /></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=RainBryan&style=for-the-badge&color=3d59a1&label=VIEWS" />
 </p>
 
 <!-- ===================== ABOUT ===================== -->
