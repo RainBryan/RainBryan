@@ -90,16 +90,13 @@ const bryan = {
 </p>
 
 <!-- ===================== SPOTIFY ===================== -->
-<!-- Hidden until a Spotify uid is added: replace YOUR_UID below, then remove these comment markers.
- Replace YOUR_UID (both places) with the uid you get from the Spotify login link. 
 <h3 align="center">🎧 Now Playing</h3>
 
 <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b27&interchange=false&bar_color=7aa2f7&bar_color_cover=true" alt="Spotify now playing" />
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=kkxp16jofr9vxayuhpemph0yr&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kkxp16jofr9vxayuhpemph0yr&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=true" alt="Spotify now playing" />
   </a>
 </p>
--->
 
 <!-- ===================== CONTACT ===================== -->
 <h3 align="center">📫 Reach Me</h3>
