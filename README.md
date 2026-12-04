@@ -51,6 +51,19 @@ const bryan = {
   <img src="https://skillicons.dev/icons?i=lua,vercel,git,github,vscode,figma&perline=6" />
 </p>
 
+<!-- ===================== PROJECTS ===================== -->
+<!-- assets/projects.svg is an animated image: the two apps swap places every few seconds. -->
+<h3 align="center">🚀 Things I've Built</h3>
+
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="StephsCal and PianoPlayer" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/RainBryan/StephsCal"><img src="https://img.shields.io/badge/StephsCal-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7" /></a>&nbsp;
+  <a href="https://github.com/RainBryan/PianoPlayer"><img src="https://img.shields.io/badge/PianoPlayer-1a1b27?style=for-the-badge&logo=python&logoColor=bb9af7" /></a>
+</p>
+
 <!-- ===================== STATS ===================== -->
 <h3 align="center">📈 GitHub Stats</h3>
 
@@ -75,6 +88,18 @@ const bryan = {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/RainBryan/RainBryan/output/github-snake.svg" />
   </picture>
 </p>
+
+<!-- ===================== SPOTIFY ===================== -->
+<!-- Hidden until a Spotify uid is added: replace YOUR_UID below, then remove these comment markers.
+ Replace YOUR_UID (both places) with the uid you get from the Spotify login link. 
+<h3 align="center">🎧 Now Playing</h3>
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b27&interchange=false&bar_color=7aa2f7&bar_color_cover=true" alt="Spotify now playing" />
+  </a>
+</p>
+-->
 
 <!-- ===================== CONTACT ===================== -->
 <h3 align="center">📫 Reach Me</h3>
