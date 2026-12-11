@@ -39,12 +39,13 @@
 <p align="center"><sub>Things I've designed, built and shipped</sub></p>
 
 <p align="center">
-  <img src="assets/projects.svg" width="100%" alt="StephsCal and PianoPlayer" />
+  <img src="assets/projects.svg" width="100%" alt="StephsCal, PianoPlayer and VideoPieer" />
 </p>
 
 <p align="center">
   <a href="https://github.com/RainBryan/StephsCal"><img src="https://img.shields.io/badge/StephsCal-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7" /></a>&nbsp;
-  <a href="https://github.com/RainBryan/PianoPlayer"><img src="https://img.shields.io/badge/PianoPlayer-1a1b27?style=for-the-badge&logo=python&logoColor=bb9af7" /></a>
+  <a href="https://github.com/RainBryan/PianoPlayer"><img src="https://img.shields.io/badge/PianoPlayer-1a1b27?style=for-the-badge&logo=python&logoColor=bb9af7" /></a>&nbsp;
+  <a href="https://github.com/RainBryan/VideoPieer"><img src="https://img.shields.io/badge/VideoPieer-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=e8508f" /></a>
 </p>
 
 <br>
